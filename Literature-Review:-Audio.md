@@ -12,15 +12,15 @@
 
 
 ### Acoustic Fingerprinting
-#### Introductory
-* [Audio fingerprinting with Python and Numpy](https://willdrevo.com/fingerprinting-and-audio-recognition-with-python/)
-* [A Fingerprint for Audio](https://medium.com/intrasonics/a-fingerprint-for-audio-3b337551a671)
-* [Audio fingerprinting - what is it and why is it useful?](https://blog.chirp.io/audio-fingerprinting-what-is-it-and-why-is-it-useful/)
-#### Technical
-* [A Review of Audio Fingerprinting](https://www.researchgate.net/publication/228347102_A_Review_of_Audio_Fingerprinting)
-* [Paper published by Shazam detailing their own algorithm](https://www.ee.columbia.edu/~dpwe/papers/Wang03-shazam.pdf)
-#### Open Source Libraries
-* [dejavu](https://github.com/worldveil/dejavu) - audio fingerprinting and recognition algorithm implemented in Python.
+* Introductory
+    - [Audio fingerprinting with Python and Numpy](https://willdrevo.com/fingerprinting-and-audio-recognition-with-python/)
+    - [A Fingerprint for Audio](https://medium.com/intrasonics/a-fingerprint-for-audio-3b337551a671)
+    - [Audio fingerprinting - what is it and why is it useful?](https://blog.chirp.io/audio-fingerprinting-what-is-it-and-why-is-it-useful/)
+* Technical
+    - [A Review of Audio Fingerprinting](https://www.researchgate.net/publication/228347102_A_Review_of_Audio_Fingerprinting)
+    - [Paper published by Shazam detailing their own algorithm](https://www.ee.columbia.edu/~dpwe/papers/Wang03-shazam.pdf)
+* Open Source Libraries
+    - [dejavu](https://github.com/worldveil/dejavu) - audio fingerprinting and recognition algorithm implemented in Python.
 
 
 ### Other Approaches
