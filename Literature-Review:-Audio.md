@@ -1,12 +1,17 @@
 ## Deep Learning for Sound Classification
-### Technical
+### Introductory
 * [Sound classification using deep learning](https://medium.com/@mikesmales/sound-classification-using-deep-learning-8bc2aa1990b7) - walkthrough of a python project using deep learning techniques for classification of environmental sounds. Uses librosa and keras. 
+### Technical
 * [Neural Network Classification of Gunshots](https://www.researchgate.net/publication/228750189_Neural_network_classification_of_gunshots_using_spectral_characteristics) - Technical paper comparing different methods of classification in relation to gunshots in particular. 
 ### Datasets
 * [Urbansound8k](https://urbansounddataset.weebly.com/urbansound8k.html) - large dataset of annotated environmental sounds.
 
 
 ## Acoustic Fingerprinting
+### Introductory
+* [Audio fingerprinting with Python and Numpy](https://willdrevo.com/fingerprinting-and-audio-recognition-with-python/)
+* [A Fingerprint for Audio](https://medium.com/intrasonics/a-fingerprint-for-audio-3b337551a671)
+* [Audio fingerprinting - what is it and why is it useful?](https://blog.chirp.io/audio-fingerprinting-what-is-it-and-why-is-it-useful/)
 ### Technical
 * 
 
