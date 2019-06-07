@@ -19,6 +19,7 @@
 * [dejavu](https://github.com/worldveil/dejavu) - audio fingerprinting and recognition algorithm implemented in Python.
 
 ## Simple DSP Approaches
+* [Audio Alignment](https://github.com/scztt/audio-alignment)
 
 ## Related Projects
 * [mimic](https://mimicproject.com/about) - a web platform with online coding environment to play with AI audio and signal processing.
