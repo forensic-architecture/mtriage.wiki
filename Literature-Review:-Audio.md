@@ -1,4 +1,4 @@
-## Deep Learning
+## Deep Learning for Sound Classification
 ### Technical
 * [Sound classification using deep learning](https://medium.com/@mikesmales/sound-classification-using-deep-learning-8bc2aa1990b7) - walkthrough of a python project using deep learning techniques for classification of environmental sounds. Uses librosa and keras. 
 * [Neural Network Classification of Gunshots](https://www.researchgate.net/publication/228750189_Neural_network_classification_of_gunshots_using_spectral_characteristics) - Technical paper comparing different methods of classification in relation to gunshots in particular. 
