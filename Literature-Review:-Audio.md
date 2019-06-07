@@ -1,7 +1,7 @@
 ## Techniques
 ### Simple DSP Approaches
 * [Audio Alignment](https://github.com/scztt/audio-alignment)
-* [Onset detection] (https://musicinformationretrieval.com/onset_detection.html)
+* [Onset detection](https://musicinformationretrieval.com/onset_detection.html)
 
 ### Deep Learning for Sound Classification
 * Introductory
