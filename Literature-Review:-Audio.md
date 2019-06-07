@@ -26,7 +26,7 @@
     - [SoundLoc](https://pdfs.semanticscholar.org/afb0/83c592a123253f5443ca592bbcbded1ee29b.pdf) - acoustic method for indoor localisation
     - [Acoustic Impulse Response Measurement](http://eprints.whiterose.ac.uk/78001/1/56.dafx2013_submission_26.pdf) - digitally capturing the acoustic signature of a space using impulse response.
 * Acoustic Indices
-    - [Visual Fingerprints of the Acoustic Environment: The Use of Acoustic Indices to Characterise Natural Habitats](https://ieeexplore.ieee.org/document/7314306)
+    - [Visual Fingerprints of the Acoustic Environment](https://ieeexplore.ieee.org/document/7314306) - The Use of Acoustic Indices to Characterise Natural Habitats
 
 ## Related Projects
 * [mimic](https://mimicproject.com/about) - a web platform with online coding environment to play with AI audio and signal processing.
