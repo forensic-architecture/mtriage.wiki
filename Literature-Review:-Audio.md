@@ -1,3 +1,4 @@
+## Techniques
 ### Simple DSP Approaches
 * [Audio Alignment](https://github.com/scztt/audio-alignment)
 
@@ -29,5 +30,5 @@
 * Acoustic Indices
     - [Visual Fingerprints of the Acoustic Environment](https://ieeexplore.ieee.org/document/7314306) - The Use of Acoustic Indices to Characterise Natural Habitats
 
-### Related Projects
+## Related Projects
 * [mimic](https://mimicproject.com/about) - a web platform with online coding environment to play with AI audio and signal processing.
