@@ -13,7 +13,7 @@
 - [R-FCN](https://arxiv.org/pdf/1605.06409.pdf)
 - [SSD](https://arxiv.org/pdf/1512.02325.pdf)
 
-## Implementations
+#### Implementations
 The following repositories implement different architectures for CV. Note that mtriage **only handles applying inference via a model**. It is not designed as a framework to train classifiers: that should be done separately. A check below indicates that inference for the model is implemented as an analyser in mtriage.
 
 - [ ] YoloV3, [Darknet](https://pjreddie.com/darknet/yolo/).
