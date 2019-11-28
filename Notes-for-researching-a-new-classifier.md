@@ -12,6 +12,6 @@ The easiest way to implement a new classifier capability is to take existing fun
 ## Existing Literature
 - if a classifier to capture the quality of interest does require custom training and development, are there any papers on [arxiv](https://arxiv.org/) or elsewhere that tell how to train for this (or a simliar) quality?
 
-Any questions or comments please write "lachlankermode" on [our Discord server](https://discord.gg/vcRP9zr).
+Any questions or comments please write in the #ml-classifiers channel on [our Discord server](https://discord.gg/vcRP9zr).
 
 
